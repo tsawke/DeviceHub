@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-10T10:58:40.992203+00:00",
+  "title": "Design System: DeviceHub",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Warm Workspace",
+        "tonalRamp": [
+          "oklch(15% 0.00410 121.56)",
+          "oklch(25% 0.00410 121.56)",
+          "oklch(35% 0.00410 121.56)",
+          "oklch(45% 0.00410 121.56)",
+          "oklch(60% 0.00410 121.56)",
+          "oklch(75% 0.00410 121.56)",
+          "oklch(85% 0.00410 121.56)",
+          "oklch(95% 0.00410 121.56)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White Working Surface",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88)",
+          "oklch(25% 0.00000 89.88)",
+          "oklch(35% 0.00000 89.88)",
+          "oklch(45% 0.00000 89.88)",
+          "oklch(60% 0.00000 89.88)",
+          "oklch(75% 0.00000 89.88)",
+          "oklch(85% 0.00000 89.88)",
+          "oklch(95% 0.00000 89.88)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite Green",
+        "tonalRamp": [
+          "oklch(15% 0.01670 163.43)",
+          "oklch(25% 0.01670 163.43)",
+          "oklch(35% 0.01670 163.43)",
+          "oklch(45% 0.01670 163.43)",
+          "oklch(60% 0.01670 163.43)",
+          "oklch(75% 0.01670 163.43)",
+          "oklch(85% 0.01670 163.43)",
+          "oklch(95% 0.01670 163.43)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Quiet Secondary Ink",
+        "tonalRamp": [
+          "oklch(15% 0.01928 156.46)",
+          "oklch(25% 0.01928 156.46)",
+          "oklch(35% 0.01928 156.46)",
+          "oklch(45% 0.01928 156.46)",
+          "oklch(60% 0.01928 156.46)",
+          "oklch(75% 0.01928 156.46)",
+          "oklch(85% 0.01928 156.46)",
+          "oklch(95% 0.01928 156.46)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Soft Divider",
+        "tonalRamp": [
+          "oklch(15% 0.01139 141.26)",
+          "oklch(25% 0.01139 141.26)",
+          "oklch(35% 0.01139 141.26)",
+          "oklch(45% 0.01139 141.26)",
+          "oklch(60% 0.01139 141.26)",
+          "oklch(75% 0.01139 141.26)",
+          "oklch(85% 0.01139 141.26)",
+          "oklch(95% 0.01139 141.26)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Deep Working Green",
+        "tonalRamp": [
+          "oklch(15% 0.07768 161.58)",
+          "oklch(25% 0.07768 161.58)",
+          "oklch(35% 0.07768 161.58)",
+          "oklch(45% 0.07768 161.58)",
+          "oklch(60% 0.07768 161.58)",
+          "oklch(75% 0.07768 161.58)",
+          "oklch(85% 0.07768 161.58)",
+          "oklch(95% 0.07768 161.58)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Soft Accent Green",
+        "tonalRamp": [
+          "oklch(15% 0.01427 148.78)",
+          "oklch(25% 0.01427 148.78)",
+          "oklch(35% 0.01427 148.78)",
+          "oklch(45% 0.01427 148.78)",
+          "oklch(60% 0.01427 148.78)",
+          "oklch(75% 0.01427 148.78)",
+          "oklch(85% 0.01427 148.78)",
+          "oklch(95% 0.01427 148.78)"
+        ]
+      },
+      "chrome": {
+        "role": "neutral",
+        "displayName": "Pale Navigation Ground",
+        "tonalRamp": [
+          "oklch(15% 0.00408 121.56)",
+          "oklch(25% 0.00408 121.56)",
+          "oklch(35% 0.00408 121.56)",
+          "oklch(45% 0.00408 121.56)",
+          "oklch(60% 0.00408 121.56)",
+          "oklch(75% 0.00408 121.56)",
+          "oklch(85% 0.00408 121.56)",
+          "oklch(95% 0.00408 121.56)"
+        ]
+      },
+      "code-surface": {
+        "role": "neutral",
+        "displayName": "Script Ground",
+        "tonalRamp": [
+          "oklch(15% 0.00283 128.49)",
+          "oklch(25% 0.00283 128.49)",
+          "oklch(35% 0.00283 128.49)",
+          "oklch(45% 0.00283 128.49)",
+          "oklch(60% 0.00283 128.49)",
+          "oklch(75% 0.00283 128.49)",
+          "oklch(85% 0.00283 128.49)",
+          "oklch(95% 0.00283 128.49)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Primary Hover",
+        "tonalRamp": [
+          "oklch(15% 0.07049 161.09)",
+          "oklch(25% 0.07049 161.09)",
+          "oklch(35% 0.07049 161.09)",
+          "oklch(45% 0.07049 161.09)",
+          "oklch(60% 0.07049 161.09)",
+          "oklch(75% 0.07049 161.09)",
+          "oklch(85% 0.07049 161.09)",
+          "oklch(95% 0.07049 161.09)"
+        ]
+      },
+      "secondary-ink": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "tonalRamp": [
+          "oklch(15% 0.04794 152.75)",
+          "oklch(25% 0.04794 152.75)",
+          "oklch(35% 0.04794 152.75)",
+          "oklch(45% 0.04794 152.75)",
+          "oklch(60% 0.04794 152.75)",
+          "oklch(75% 0.04794 152.75)",
+          "oklch(85% 0.04794 152.75)",
+          "oklch(95% 0.04794 152.75)"
+        ]
+      },
+      "secondary-hover": {
+        "role": "neutral",
+        "displayName": "Secondary Hover",
+        "tonalRamp": [
+          "oklch(15% 0.01234 137.78)",
+          "oklch(25% 0.01234 137.78)",
+          "oklch(35% 0.01234 137.78)",
+          "oklch(45% 0.01234 137.78)",
+          "oklch(60% 0.01234 137.78)",
+          "oklch(75% 0.01234 137.78)",
+          "oklch(85% 0.01234 137.78)",
+          "oklch(95% 0.01234 137.78)"
+        ]
+      },
+      "danger-surface": {
+        "role": "secondary",
+        "displayName": "Danger Surface",
+        "tonalRamp": [
+          "oklch(15% 0.01541 27.28)",
+          "oklch(25% 0.01541 27.28)",
+          "oklch(35% 0.01541 27.28)",
+          "oklch(45% 0.01541 27.28)",
+          "oklch(60% 0.01541 27.28)",
+          "oklch(75% 0.01541 27.28)",
+          "oklch(85% 0.01541 27.28)",
+          "oklch(95% 0.01541 27.28)"
+        ]
+      },
+      "danger-ink": {
+        "role": "secondary",
+        "displayName": "Danger Ink",
+        "tonalRamp": [
+          "oklch(15% 0.15039 26.20)",
+          "oklch(25% 0.15039 26.20)",
+          "oklch(35% 0.15039 26.20)",
+          "oklch(45% 0.15039 26.20)",
+          "oklch(60% 0.15039 26.20)",
+          "oklch(75% 0.15039 26.20)",
+          "oklch(85% 0.15039 26.20)",
+          "oklch(95% 0.15039 26.20)"
+        ]
+      },
+      "danger-line": {
+        "role": "secondary",
+        "displayName": "Danger Line",
+        "tonalRamp": [
+          "oklch(15% 0.02988 30.65)",
+          "oklch(25% 0.02988 30.65)",
+          "oklch(35% 0.02988 30.65)",
+          "oklch(45% 0.02988 30.65)",
+          "oklch(60% 0.02988 30.65)",
+          "oklch(75% 0.02988 30.65)",
+          "oklch(85% 0.02988 30.65)",
+          "oklch(95% 0.02988 30.65)"
+        ]
+      },
+      "input-line": {
+        "role": "neutral",
+        "displayName": "Input Line",
+        "tonalRamp": [
+          "oklch(15% 0.02065 138.44)",
+          "oklch(25% 0.02065 138.44)",
+          "oklch(35% 0.02065 138.44)",
+          "oklch(45% 0.02065 138.44)",
+          "oklch(60% 0.02065 138.44)",
+          "oklch(75% 0.02065 138.44)",
+          "oklch(85% 0.02065 138.44)",
+          "oklch(95% 0.02065 138.44)"
+        ]
+      },
+      "input-hover-line": {
+        "role": "neutral",
+        "displayName": "Input Hover Line",
+        "tonalRamp": [
+          "oklch(15% 0.04404 148.32)",
+          "oklch(25% 0.04404 148.32)",
+          "oklch(35% 0.04404 148.32)",
+          "oklch(45% 0.04404 148.32)",
+          "oklch(60% 0.04404 148.32)",
+          "oklch(75% 0.04404 148.32)",
+          "oklch(85% 0.04404 148.32)",
+          "oklch(95% 0.04404 148.32)"
+        ]
+      },
+      "nav-selected": {
+        "role": "neutral",
+        "displayName": "Nav Selected",
+        "tonalRamp": [
+          "oklch(15% 0.01691 137.03)",
+          "oklch(25% 0.01691 137.03)",
+          "oklch(35% 0.01691 137.03)",
+          "oklch(45% 0.01691 137.03)",
+          "oklch(60% 0.01691 137.03)",
+          "oklch(75% 0.01691 137.03)",
+          "oklch(85% 0.01691 137.03)",
+          "oklch(95% 0.01691 137.03)"
+        ]
+      },
+      "nav-selected-ink": {
+        "role": "neutral",
+        "displayName": "Nav Selected Ink",
+        "tonalRamp": [
+          "oklch(15% 0.06887 157.52)",
+          "oklch(25% 0.06887 157.52)",
+          "oklch(35% 0.06887 157.52)",
+          "oklch(45% 0.06887 157.52)",
+          "oklch(60% 0.06887 157.52)",
+          "oklch(75% 0.06887 157.52)",
+          "oklch(85% 0.06887 157.52)",
+          "oklch(95% 0.06887 157.52)"
+        ]
+      },
+      "nav-hover": {
+        "role": "neutral",
+        "displayName": "Nav Hover",
+        "tonalRamp": [
+          "oklch(15% 0.01141 128.59)",
+          "oklch(25% 0.01141 128.59)",
+          "oklch(35% 0.01141 128.59)",
+          "oklch(45% 0.01141 128.59)",
+          "oklch(60% 0.01141 128.59)",
+          "oklch(75% 0.01141 128.59)",
+          "oklch(85% 0.01141 128.59)",
+          "oklch(95% 0.01141 128.59)"
+        ]
+      },
+      "running-ink": {
+        "role": "secondary",
+        "displayName": "Running Ink",
+        "tonalRamp": [
+          "oklch(15% 0.08135 153.54)",
+          "oklch(25% 0.08135 153.54)",
+          "oklch(35% 0.08135 153.54)",
+          "oklch(45% 0.08135 153.54)",
+          "oklch(60% 0.08135 153.54)",
+          "oklch(75% 0.08135 153.54)",
+          "oklch(85% 0.08135 153.54)",
+          "oklch(95% 0.08135 153.54)"
+        ]
+      },
+      "running-surface": {
+        "role": "secondary",
+        "displayName": "Running Surface",
+        "tonalRamp": [
+          "oklch(15% 0.01697 145.44)",
+          "oklch(25% 0.01697 145.44)",
+          "oklch(35% 0.01697 145.44)",
+          "oklch(45% 0.01697 145.44)",
+          "oklch(60% 0.01697 145.44)",
+          "oklch(75% 0.01697 145.44)",
+          "oklch(85% 0.01697 145.44)",
+          "oklch(95% 0.01697 145.44)"
+        ]
+      },
+      "queued-ink": {
+        "role": "secondary",
+        "displayName": "Queued Ink",
+        "tonalRamp": [
+          "oklch(15% 0.07964 84.76)",
+          "oklch(25% 0.07964 84.76)",
+          "oklch(35% 0.07964 84.76)",
+          "oklch(45% 0.07964 84.76)",
+          "oklch(60% 0.07964 84.76)",
+          "oklch(75% 0.07964 84.76)",
+          "oklch(85% 0.07964 84.76)",
+          "oklch(95% 0.07964 84.76)"
+        ]
+      },
+      "queued-surface": {
+        "role": "secondary",
+        "displayName": "Queued Surface",
+        "tonalRamp": [
+          "oklch(15% 0.02242 87.15)",
+          "oklch(25% 0.02242 87.15)",
+          "oklch(35% 0.02242 87.15)",
+          "oklch(45% 0.02242 87.15)",
+          "oklch(60% 0.02242 87.15)",
+          "oklch(75% 0.02242 87.15)",
+          "oklch(85% 0.02242 87.15)",
+          "oklch(95% 0.02242 87.15)"
+        ]
+      },
+      "succeeded-ink": {
+        "role": "secondary",
+        "displayName": "Succeeded Ink",
+        "tonalRamp": [
+          "oklch(15% 0.07640 155.39)",
+          "oklch(25% 0.07640 155.39)",
+          "oklch(35% 0.07640 155.39)",
+          "oklch(45% 0.07640 155.39)",
+          "oklch(60% 0.07640 155.39)",
+          "oklch(75% 0.07640 155.39)",
+          "oklch(85% 0.07640 155.39)",
+          "oklch(95% 0.07640 155.39)"
+        ]
+      },
+      "succeeded-surface": {
+        "role": "secondary",
+        "displayName": "Succeeded Surface",
+        "tonalRamp": [
+          "oklch(15% 0.01241 157.00)",
+          "oklch(25% 0.01241 157.00)",
+          "oklch(35% 0.01241 157.00)",
+          "oklch(45% 0.01241 157.00)",
+          "oklch(60% 0.01241 157.00)",
+          "oklch(75% 0.01241 157.00)",
+          "oklch(85% 0.01241 157.00)",
+          "oklch(95% 0.01241 157.00)"
+        ]
+      },
+      "failed-ink": {
+        "role": "secondary",
+        "displayName": "Failed Ink",
+        "tonalRamp": [
+          "oklch(15% 0.13061 27.90)",
+          "oklch(25% 0.13061 27.90)",
+          "oklch(35% 0.13061 27.90)",
+          "oklch(45% 0.13061 27.90)",
+          "oklch(60% 0.13061 27.90)",
+          "oklch(75% 0.13061 27.90)",
+          "oklch(85% 0.13061 27.90)",
+          "oklch(95% 0.13061 27.90)"
+        ]
+      },
+      "failed-surface": {
+        "role": "secondary",
+        "displayName": "Failed Surface",
+        "tonalRamp": [
+          "oklch(15% 0.01472 33.07)",
+          "oklch(25% 0.01472 33.07)",
+          "oklch(35% 0.01472 33.07)",
+          "oklch(45% 0.01472 33.07)",
+          "oklch(60% 0.01472 33.07)",
+          "oklch(75% 0.01472 33.07)",
+          "oklch(85% 0.01472 33.07)",
+          "oklch(95% 0.01472 33.07)"
+        ]
+      },
+      "unknown-ink": {
+        "role": "secondary",
+        "displayName": "Unknown Ink",
+        "tonalRamp": [
+          "oklch(15% 0.10501 71.74)",
+          "oklch(25% 0.10501 71.74)",
+          "oklch(35% 0.10501 71.74)",
+          "oklch(45% 0.10501 71.74)",
+          "oklch(60% 0.10501 71.74)",
+          "oklch(75% 0.10501 71.74)",
+          "oklch(85% 0.10501 71.74)",
+          "oklch(95% 0.10501 71.74)"
+        ]
+      },
+      "unknown-surface": {
+        "role": "secondary",
+        "displayName": "Unknown Surface",
+        "tonalRamp": [
+          "oklch(15% 0.03520 85.41)",
+          "oklch(25% 0.03520 85.41)",
+          "oklch(35% 0.03520 85.41)",
+          "oklch(45% 0.03520 85.41)",
+          "oklch(60% 0.03520 85.41)",
+          "oklch(75% 0.03520 85.41)",
+          "oklch(85% 0.03520 85.41)",
+          "oklch(95% 0.03520 85.41)"
+        ]
+      },
+      "status-online": {
+        "role": "secondary",
+        "displayName": "Status Online",
+        "tonalRamp": [
+          "oklch(15% 0.09832 151.88)",
+          "oklch(25% 0.09832 151.88)",
+          "oklch(35% 0.09832 151.88)",
+          "oklch(45% 0.09832 151.88)",
+          "oklch(60% 0.09832 151.88)",
+          "oklch(75% 0.09832 151.88)",
+          "oklch(85% 0.09832 151.88)",
+          "oklch(95% 0.09832 151.88)"
+        ]
+      },
+      "status-off": {
+        "role": "secondary",
+        "displayName": "Status Off",
+        "tonalRamp": [
+          "oklch(15% 0.01638 151.63)",
+          "oklch(25% 0.01638 151.63)",
+          "oklch(35% 0.01638 151.63)",
+          "oklch(45% 0.01638 151.63)",
+          "oklch(60% 0.01638 151.63)",
+          "oklch(75% 0.01638 151.63)",
+          "oklch(85% 0.01638 151.63)",
+          "oklch(95% 0.01638 151.63)"
+        ]
+      },
+      "console-surface": {
+        "role": "neutral",
+        "displayName": "Console Surface",
+        "tonalRamp": [
+          "oklch(15% 0.03011 155.71)",
+          "oklch(25% 0.03011 155.71)",
+          "oklch(35% 0.03011 155.71)",
+          "oklch(45% 0.03011 155.71)",
+          "oklch(60% 0.03011 155.71)",
+          "oklch(75% 0.03011 155.71)",
+          "oklch(85% 0.03011 155.71)",
+          "oklch(95% 0.03011 155.71)"
+        ]
+      },
+      "console-ink": {
+        "role": "neutral",
+        "displayName": "Console Ink",
+        "tonalRamp": [
+          "oklch(15% 0.02503 143.49)",
+          "oklch(25% 0.02503 143.49)",
+          "oklch(35% 0.02503 143.49)",
+          "oklch(45% 0.02503 143.49)",
+          "oklch(60% 0.02503 143.49)",
+          "oklch(75% 0.02503 143.49)",
+          "oklch(85% 0.02503 143.49)",
+          "oklch(95% 0.02503 143.49)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Standard desktop page heading."
+      },
+      "headline-mobile": {
+        "displayName": "Headline Mobile",
+        "purpose": "Page heading at or below the mobile breakpoint."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Compact panel title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Root inherited body size."
+      },
+      "intro": {
+        "displayName": "Intro",
+        "purpose": "Page-introduction paragraph."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Standard action label."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form field label."
+      },
+      "metadata": {
+        "displayName": "Metadata",
+        "purpose": "Secondary operational metadata."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Script editor and script-preview text."
+      }
+    },
+    "shadows": [
+      {
+        "name": "toast",
+        "value": "0 8px 24px #172e2426",
+        "purpose": "The fixed transient toast only; working panels remain flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-transition",
+        "value": "background 0.15s, transform 0.15s",
+        "purpose": "Button hover and press response; omitted easing uses the CSS default ease."
+      },
+      {
+        "name": "button-press",
+        "value": "translateY(1px)",
+        "purpose": "Enabled button active state."
+      },
+      {
+        "name": "loading-spin",
+        "value": "spin 0.9s linear infinite",
+        "purpose": "Loading icon rotation to rotate(360deg); reduced-motion disables all animation and transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1550px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1200px"
+      },
+      {
+        "name": "stack-max",
+        "value": "1000px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Create the next task with the primary action.",
+      "html": "<button type=\"button\" class=\"ds-button-primary\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>创建任务</button>",
+      "css": ".ds-button-primary { border: 1px solid transparent; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 16px; font-weight: 600; font-size: 12px; line-height: 1.5; white-space: nowrap; transition: background 0.15s, transform 0.15s; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; cursor: pointer; background: var(--accent, #256247); color: #fff; } .ds-button-primary:hover:not(:disabled) { background: #1b5139; } .ds-button-primary:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; } .ds-button-primary:active:not(:disabled) { transform: translateY(1px); } .ds-button-primary:disabled { cursor: not-allowed; opacity: 0.55; } @media (prefers-reduced-motion: reduce) { .ds-button-primary { transition: none; } }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A secondary action on a working surface.",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\">返回任务</button>",
+      "css": ".ds-button-secondary { border: 1px solid transparent; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 16px; font-weight: 600; font-size: 12px; line-height: 1.5; white-space: nowrap; transition: background 0.15s, transform 0.15s; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; cursor: pointer; background: #fff; border-color: var(--line, #dce2db); color: #314d39; } .ds-button-secondary:hover:not(:disabled) { background: #edf3eb; } .ds-button-secondary:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; } .ds-button-secondary:active:not(:disabled) { transform: translateY(1px); } .ds-button-secondary:disabled { cursor: not-allowed; opacity: 0.55; } @media (prefers-reduced-motion: reduce) { .ds-button-secondary { transition: none; } }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Cancellation uses the existing pale semantic danger treatment.",
+      "html": "<button type=\"button\" class=\"ds-button-danger\">取消任务</button>",
+      "css": ".ds-button-danger { border: 1px solid transparent; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 16px; font-weight: 600; font-size: 12px; line-height: 1.5; white-space: nowrap; transition: background 0.15s, transform 0.15s; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; cursor: pointer; background: #fff1ef; color: #a73531; border-color: #f0d6d1; } .ds-button-danger:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; } .ds-button-danger:active:not(:disabled) { transform: translateY(1px); } .ds-button-danger:disabled { cursor: not-allowed; opacity: 0.55; } @media (prefers-reduced-motion: reduce) { .ds-button-danger { transition: none; } }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A labeled full-width task field.",
+      "html": "<label class=\"ds-field-label\">任务名称<input class=\"ds-field-input\" type=\"text\" placeholder=\"为这次执行命名\"/></label>",
+      "css": ".ds-field-label { display: block; font-size: 11px; font-weight: 600; color: #475a4c; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; } .ds-field-input { -webkit-tap-highlight-color: transparent; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; font-weight: 400; margin-top: 8px; } .ds-field-input:hover { border-color: #8ca68f; } .ds-field-input:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; } .ds-field-input::placeholder { color: #6b766d; opacity: 1; }"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Desktop selected destination; source uses a horizontal mobile form.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"主导航\"><button type=\"button\" class=\"ds-nav-item\" aria-current=\"page\">任务空间</button><button type=\"button\" class=\"ds-nav-item\">设备</button></nav>",
+      "css": ".ds-navigation { font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; width: 210px; } .ds-nav-item { width: 100%; display: flex; align-items: center; gap: 12px; border: 0; background: transparent; padding: 12px 13px; text-align: left; border-radius: 8px; color: var(--muted, #5c6860); font-size: 13px; } .ds-nav-item { font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; cursor: pointer; } .ds-nav-item[aria-current=\"page\"] { background: #e6eee3; color: #24543a; font-weight: 700; } .ds-nav-item:hover { background: #edf1e9; } .ds-nav-item:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; }"
+    },
+    {
+      "name": "Task Filters",
+      "kind": "nav",
+      "refersTo": "task-filter",
+      "description": "Pressed task filters combine semantic state with the accent rule.",
+      "html": "<div class=\"ds-filters\" role=\"group\" aria-label=\"任务筛选\"><button type=\"button\" class=\"ds-filter\" aria-pressed=\"true\">全部任务</button><button type=\"button\" class=\"ds-filter\" aria-pressed=\"false\">运行中</button><button type=\"button\" class=\"ds-filter\" aria-pressed=\"false\">失败</button></div>",
+      "css": ".ds-filters { display: flex; gap: 21px; align-items: stretch; min-height: 65px; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; } .ds-filter { display: flex; gap: 7px; align-items: center; background: none; border: 0; border-bottom: 2px solid transparent; padding: 0 0 1px; font-size: 12px; color: var(--muted, #5c6860); white-space: nowrap; } .ds-filter { font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; cursor: pointer; } .ds-filter[aria-pressed=\"true\"] { border-bottom-color: var(--accent, #256247); color: var(--accent, #256247); font-weight: 700; } .ds-filter:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; }"
+    },
+    {
+      "name": "Execution Status Chips",
+      "kind": "chip",
+      "refersTo": "status-running",
+      "description": "Readable status labels with a current-color dot; static descriptions, not controls.",
+      "html": "<div class=\"ds-status-set\"><span class=\"ds-badge ds-running\"><i aria-hidden=\"true\"></i>运行中</span><span class=\"ds-badge ds-queued\"><i aria-hidden=\"true\"></i>排队中</span><span class=\"ds-badge ds-succeeded\"><i aria-hidden=\"true\"></i>已完成</span><span class=\"ds-badge ds-failed\"><i aria-hidden=\"true\"></i>失败</span><span class=\"ds-badge ds-unknown\"><i aria-hidden=\"true\"></i>状态未知</span></div>",
+      "css": ".ds-status-set { display: flex; gap: 8px; flex-wrap: wrap; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; } .ds-badge { font-size: 10px; border-radius: 5px; display: inline-flex; gap: 5px; align-items: center; justify-self: start; white-space: nowrap; padding: 5px 7px; color: #526557; background: #eff2ed; } .ds-badge i { width: 5px; height: 5px; border-radius: 50%; background: currentColor; } .ds-badge.ds-running { color: #326845; background: #e8f2e8; } .ds-badge.ds-queued { color: #7c632c; background: #f9f2e2; } .ds-badge.ds-succeeded { color: #3c7050; background: #e9f2ec; } .ds-badge.ds-failed { color: #a34239; background: #f9ece9; } .ds-badge.ds-unknown { color: #96651d; background: #fff3da; }"
+    },
+    {
+      "name": "Working Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "A flat bordered working container using the existing assignment-panel inset.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">分配与执行</h2><p class=\"ds-panel-copy\">定义资源条件，检查当前设备。</p></section>",
+      "css": ".ds-panel { background: var(--surface, #fff); border: 1px solid var(--line, #dce2db); border-radius: 12px; overflow: hidden; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; color: var(--ink, #202a25); padding: 24px; } .ds-panel-title { font-size: 14px; font-weight: 650; margin: 0; color: var(--ink, #202a25); } .ds-panel-copy { font-size: 12px; line-height: 1.8; color: var(--muted, #5c6860); margin: 9px 0 0; }"
+    },
+    {
+      "name": "Compatibility Failure and Retry",
+      "kind": "custom",
+      "refersTo": "compatibility",
+      "description": "Static failure/retry presentation; the application owns fetching, invalidation and live state.",
+      "html": "<section class=\"ds-compatibility\" aria-live=\"polite\" aria-busy=\"false\"><h3><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/></svg>兼容性预览</h3><p class=\"ds-field-error\">无法更新匹配结果：连接暂时不可用</p><button type=\"button\" class=\"ds-retry\">重新检查</button><p class=\"ds-form-note\">仍可提交到队列，调度器会重新核对实际条件。</p></section>",
+      "css": ".ds-compatibility { border-top: 1px solid var(--line, #dce2db); margin-top: 25px; padding-top: 19px; margin-bottom: 25px; font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; color: var(--ink, #202a25); } .ds-compatibility h3 { display: flex; align-items: center; gap: 7px; font-size: 11px; margin: 0 0 16px; } .ds-field-error { color: #a43832; font-size: 11px; line-height: 1.8; } .ds-retry { border: 0; background: none; padding: 5px; font-size: 10px; color: var(--accent, #256247); } .ds-retry { font-family: 'Manrope Variable', 'Microsoft YaHei', 'PingFang SC', sans-serif; cursor: pointer; } .ds-retry:focus-visible { outline: 2px solid var(--accent, #256247); outline-offset: 4px; } .ds-form-note { font-size: 10px; line-height: 1.9; color: var(--muted, #5c6860); margin: 13px 0 0; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Task Workspace",
+    "overview": "The quiet, task-first workspace is an implementation choice under the user's authorization to build the first local release. Warm near-white surfaces, graphite text, restrained green controls and aligned records keep execution state easy to inspect. DeviceHub remains a working name; this record establishes the built interface rather than a user-approved brand identity.\n\nThe existing code-led direction draws on research notebooks, library finding aids, technical documentation and editorial indexes. Direction seed 6 (`8ad49fea`) contributed rigorous alignment, short annotations and dense readable records without imitating printed paper. This scan merges that incumbent direction with `web/src/style.css` and sampled components in `web/src/main.tsx`; exact tokens below describe the implementation.\n\nNo approved raster composition or QUALITY BAR card exists. The initial finish review requested fixes; the later ship verdict covers only narrow headline reflow, programmatic selected controls and compatibility preview failure/staleness. This documentation pass performs source checks and makes no whole-surface approval claim.",
+    "keyCharacteristics": [
+      "Flat bordered working surfaces with a limited transient shadow.",
+      "A compact sans-serif hierarchy and monospace execution evidence.",
+      "Current state expressed through text, restrained color and programmatic control semantics."
+    ],
+    "rules": [
+      {
+        "name": "The State With Text Rule",
+        "body": "Use color with a readable status or action label. The task badges and connection indicators carry text alongside their colored marks.",
+        "section": "colors"
+      },
+      {
+        "name": "The Working Surface Rule",
+        "body": "Keep persistent panels flat and separated by tone or a fine border. Reserve the observed shadow for the transient toast.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the frontmatter primitives for the built palette, typography and corner roles; retain the CSS custom properties as the implementation source.",
+      "Do preserve visible keyboard focus and expose selected navigation with aria-current=\"page\" and filter or view buttons with aria-pressed.",
+      "Do show compatibility loading, failure and retry states for the current task specification, with the scheduler-validation explanation when the preview fails.",
+      "Do reflow the headline and creation action at narrow widths and let the editor and assignment panel form one column.",
+      "Do pair execution status with text and retain real script, log and result content as the interface evidence."
+    ],
+    "donts": [
+      "Don't present the working direction, synthesized tonal ramps or the scoped finish verdict as a user-approved brand or whole-surface approval.",
+      "Don't display compatibility candidates belonging to an earlier specification.",
+      "Don't apply a panel shadow or a new decorative heading treatment as a default extension of this system.",
+      "Don't imply an active native iPad executor or automatic architecture translation through controls; preserve their roadmap status."
+    ]
+  }
+}
