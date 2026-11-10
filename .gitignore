@@ -1,0 +1,12 @@
+data/
+work/
+releases/
+web/node_modules/
+internal/ui/dist/*
+.env
+*.log
+*.exe
+*.test
+*.tsbuildinfo
+.DS_Store
+.impeccable/review/
