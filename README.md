@@ -1,3 +1,5 @@
+[English](README.en.md)
+
 # DeviceHub
 
 个人设备任务中枢。通过一个 Web 控制台管理桌面 Worker 与已有 SSH 设备，提交 Python / Shell 任务，追踪日志并收集结果。第一阶段面向个人可信设备，默认仅在本机开放服务。
