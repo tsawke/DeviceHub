@@ -20,6 +20,7 @@ foreach ($target in $targets) {
     $staging=Join-Path $projectRoot ('work/package/'+$version+'/'+$target.name)
     New-Item -ItemType Directory -Path $staging -Force | Out-Null
     Copy-Item -LiteralPath $source -Destination (Join-Path $staging $target.output)
+    Copy-Item -LiteralPath (Join-Path $projectRoot 'LICENSE') -Destination (Join-Path $staging 'LICENSE') -Force
     @"
 DeviceHub $version — $($target.name)
 
